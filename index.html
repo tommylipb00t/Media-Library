@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Movie Library</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white min-h-screen">
+  <header class="p-4 text-center text-2xl font-bold">
+    🎬 My Movie Library
+  </header>
+
+  <main class="p-4 max-w-7xl mx-auto">
+    <input
+      id="search"
+      type="text"
+      placeholder="Search movies or shows..."
+      class="w-full p-3 rounded text-black mb-4"
+    />
+
+    <div id="movies-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4"></div>
+  </main>
+
+  <div id="modal" class="fixed inset-0 bg-black/80 hidden z-50 p-4 overflow-y-auto">
+    <div class="max-w-md mx-auto bg-gray-800 rounded-2xl shadow-2xl relative">
+      <button id="closeModal" class="absolute top-2 right-3 text-3xl leading-none">&times;</button>
+
+      <img id="modal-poster" class="w-full h-96 object-cover rounded-t-2xl" alt="" />
+
+      <div class="p-4">
+        <h2 id="modal-title" class="text-2xl font-bold"></h2>
+        <div id="modal-meta" class="text-sm text-gray-300 mt-1"></div>
+        <p id="modal-description" class="mt-3 text-gray-200"></p>
+        <div id="modal-cast" class="mt-3 text-sm text-gray-400"></div>
+        <div id="modal-episodes" class="mt-4 text-sm text-gray-300"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
